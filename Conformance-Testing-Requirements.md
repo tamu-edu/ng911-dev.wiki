@@ -21,7 +21,6 @@ This project will initially focus on conformance testing of the following nine F
 
 * LIS - Location Information Server
   * [LIS_Requirements_v240615_copied240428.xlsx](https://github.com/user-attachments/files/19949859/LIS_Requirements_v240615_copied240428.xlsx)
-
 * BCF - Border Control Function
   * [O-BCF Requirements_copied240428.xlsx](https://github.com/user-attachments/files/19949862/O-BCF.Requirements_copied240428.xlsx)
 * ESRP - Emergency Services Routing Proxy
