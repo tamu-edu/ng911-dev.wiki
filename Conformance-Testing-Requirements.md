@@ -20,23 +20,24 @@ The NENA i3 standard specifics requirements, recommendations and optional behavi
 This project will initially focus on conformance testing of the following nine Functional Elements (FEs).  The list of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  The files for each FE are listed below:
 
 * LIS - Location Information Server
-  * [LIS_Requirements_v240615.xlsx](https://github.com/user-attachments/files/19946489/LIS_Requirements_v240615.xlsx)
+  * [LIS_Requirements_v240615_copied240428.xlsx](https://github.com/user-attachments/files/19949859/LIS_Requirements_v240615_copied240428.xlsx)
+
 * BCF - Border Control Function
-  * [I-BCF Requirements.xlsx](https://github.com/user-attachments/files/19946497/I-BCF.Requirements.xlsx)
-  * [O-BCF Requirements.xlsx](https://github.com/user-attachments/files/19946517/O-BCF.Requirements.xlsx)
+  * [O-BCF Requirements_copied240428.xlsx](https://github.com/user-attachments/files/19949862/O-BCF.Requirements_copied240428.xlsx)
 * ESRP - Emergency Services Routing Proxy
-  * [ECRF-LVF_Requirements_v250129.xlsx](https://github.com/user-attachments/files/19946535/ECRF-LVF_Requirements_v250129.xlsx)
+  * [ESRP Requirements_copied240428.xlsx](https://github.com/user-attachments/files/19949865/ESRP.Requirements_copied240428.xlsx)
 * ECRF - Emergency Communications Routing Function
-  * [ECRF-LVF_Requirements_v250129.xlsx](https://github.com/user-attachments/files/19946542/ECRF-LVF_Requirements_v250129.xlsx)
+  * [ECRF-LVF_Requirements_v250129_copied240428.xlsx](https://github.com/user-attachments/files/19949870/ECRF-LVF_Requirements_v250129_copied240428.xlsx)
 * LVF - Location Verification Function
-  * [ECRF-LVF_Requirements_v250129.xlsx](https://github.com/user-attachments/files/19946542/ECRF-LVF_Requirements_v250129.xlsx)
+  * [ECRF-LVF_Requirements_v250129_copied240428.xlsx](https://github.com/user-attachments/files/19949871/ECRF-LVF_Requirements_v250129_copied240428.xlsx)
 * PS - Policy Store
-  * [PS_Requirements_v250119.xlsx](https://github.com/user-attachments/files/19946553/PS_Requirements_v250119.xlsx)
+  * [PS_Requirements_v250119_copied240428.xlsx](https://github.com/user-attachments/files/19949872/PS_Requirements_v250119_copied240428.xlsx)
 * BRG - Conference Bridge
-  * [BRIDGE_Requirements_v250214.xlsx](https://github.com/user-attachments/files/19946561/BRIDGE_Requirements_v250214.xlsx)
+  * [BRIDGE_Requirements_v250214_copied240428.xlsx](https://github.com/user-attachments/files/19949874/BRIDGE_Requirements_v250214_copied240428.xlsx)
 * LOG - Logger
-  * [Logging_Service_Requirements_v250214.xlsx](https://github.com/user-attachments/files/19946566/Logging_Service_Requirements_v250214.xlsx)
+  * [Logging_Service_Requirements_v250214_copied240428.xlsx](https://github.com/user-attachments/files/19949875/Logging_Service_Requirements_v250214_copied240428.xlsx)
 * CHE - Call Handling Equipment
-  * [Call Handling Requirements.xlsx](https://github.com/user-attachments/files/19946575/Call.Handling.Requirements.xlsx)
+  * [Call Handling Requirements_copied240428.xlsx](https://github.com/user-attachments/files/19949855/Call.Handling.Requirements_copied240428.xlsx)
+
 
 The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
