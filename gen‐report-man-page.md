@@ -31,6 +31,9 @@ Identifies the filename of the new report (does not include the filename extensi
 `--format { docx | pdf | xml | json | csv }`
 
 Identifies the desired report format.
+* PDF and DOCX: summary or detailed reports for humans
+* XML(JUnitXML): for CI/CD integration
+* JSON & CSV: for data analysis
 
 `--detailed { false | true }`
 
