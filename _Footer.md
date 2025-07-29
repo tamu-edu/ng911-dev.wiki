@@ -1,1 +1,1 @@
-[<img width="1000" height="183" alt="image" src="https://github.com/user-attachments/assets/1e345921-fb5a-4368-9325-23fa6487ee1e" />](https://cacn.tamus.edu)
+[<img width="750" height="137" alt="image" src="https://github.com/user-attachments/assets/fddb6455-cc04-4772-87df-8c0fd61e8804" />](https://cacn.tamus.edu)
