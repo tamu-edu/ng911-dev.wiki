@@ -10,7 +10,7 @@ Advanced users may wish to modify the run configuration so meet advanced needs. 
 # Location
 The default location for the run_config.yaml file is:
 
-Advanced users can use the --gen-rc argument to save a run_config.yaml file to a specified location.  They can edit that file, and then run the test suite with the modified run_config with the --use-rc argument.
+Advanced users can use the --gen-rc argument of the test suite to save a run_config.yaml file to a specified location.  They can edit that file, and then run the test suite with the modified run_config with the --use-rc argument.
 
 # run_config.yaml
 Future: Recommendations for advanced users 
