@@ -1,1 +1,1 @@
-<img width="500" alt="CFACAN - Seal with Text Horizontal - White" src="https://github.com/user-attachments/assets/7327e50b-4575-4a85-852a-0edb2fe38307" />
+[<img width="500" alt="CFACAN - Seal with Text Horizontal - White" src="https://github.com/user-attachments/assets/7327e50b-4575-4a85-852a-0edb2fe38307" />](https://cacn.tamus.edu)
