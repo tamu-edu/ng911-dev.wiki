@@ -7,7 +7,7 @@ The launch configuration template file are located in /templates/launch_config.y
 Copy the file to a convenient location on your machine that will not be overwritten when you clone the github.
 
 # launch_config.yaml
-The lab info file contains identification information about the test campaing, including:
+The lab info file contains identification information about the test campaign, including:
 * Report Files
   * Output directory
   * Report filename and destination directory name components
