@@ -1,4 +1,4 @@
-** 2025-07-31** (Coming Soon!)
+**2025-07-31** (Coming Soon!)
 * The first release of the Conformance Testing software suite and the ISO 17025 Lab documentation will be ready.
 
 **2025-07-28**
