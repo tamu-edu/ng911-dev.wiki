@@ -1,3 +1,5 @@
+# Updates in Progress
+This wiki is being updated to accomodate software a documentation details that will be uploaded on Thursday, July 31, 2025.  You are welcome to look around.  But we recommend not taking any action on what you find here until we have a chance to check everything.  Come back again on August 1st.
 # NG9-1-1 Conformance and Interoperability Program
 The NG9-1-1 Conformance and Interoperability Program will deliver conformance, interoperability, and end-to-end testing of NG9-1-1 solutions.
 ## [Project News](https://github.com/tamu-edu/ng911-dev/wiki/Project-News)
