@@ -1,6 +1,7 @@
-Welcome to the ng911-dev wiki!
+# NG9-1-1 Conformance and Interoperability Program
+The NG9-1-1 Conformance and Interoperability Program will deliver conformance, interoperability, and end-to-end testing of NG9-1-1 solutions.
+## [Project News](https://github.com/tamu-edu/ng911-dev/wiki/Project-News)
 
-This wiki is under development and is initially being created to hold the conformance testing requirements for functional elements. Look for much more content to be added over the next couple of months.
 
 
 [Conformance Testing Requirements](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Requirements)
