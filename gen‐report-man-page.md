@@ -38,5 +38,5 @@ Identifies the desired report format.
 `--detailed { false | true }`
 
 Indicates whether a detailed report should be generated:
-* false: include a verdict for each requirement tested
+* false: include a verdict for each requirement tested. Default value.
 * true: include a verdict for each requirement and each variation
