@@ -6,6 +6,7 @@ The NG9-1-1 Conformance and Interoperability Program will deliver conformance, i
 * Conformance Testing
   * [Overview](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Overview)
   * [Requirements](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Requirements)
+  * [Test Descriptions](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Test-Descriptions)
   * [Test Software](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Software)
 * Interoperability Testing
   * [Overview](https://github.com/tamu-edu/ng911-dev/wiki/Interoperability-Testing-Overview)
