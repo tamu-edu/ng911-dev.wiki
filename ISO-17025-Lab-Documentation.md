@@ -3,7 +3,7 @@ The following documentation is used by the Texas A&M Center for Applied Communic
 **To Get Started:** Please refer to the [Quality Manual](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Documentation#quality-manual) which provides direction and guidelines for the relevant resources. 
 
 # Forms
-* ([F-001 Complaint Processing Form.docx](https://github.com/user-attachments/files/21514843/F-001.Complaint.Processing.Form.docx)
+* [F-001 Complaint Processing Form.docx](https://github.com/user-attachments/files/21514843/F-001.Complaint.Processing.Form.docx)
 * F-002 Information Disclosure Justification
 * F-003 Confidentiality Acknowledgement
 * F-004 Impartiality Acknowledgement
