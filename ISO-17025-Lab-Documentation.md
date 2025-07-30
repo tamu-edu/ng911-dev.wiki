@@ -21,7 +21,6 @@ The following documentation is used by the Texas A&M Center for Applied Communic
 * [F-016 New SOP Template.docx](https://github.com/user-attachments/files/21515057/F-016.New.SOP.Template.docx)
 * [F-017 Major Item Requisition Form.docx](https://github.com/user-attachments/files/21515059/F-017.Major.Item.Requisition.Form.docx)
 * [F-018 Corrective and Preventive Action Request (CPAR).docx](https://github.com/user-attachments/files/21515063/F-018.Corrective.and.Preventive.Action.Request.CPAR.docx)
-)
 * [F-019 Deviation Justification and Acceptance.docx](https://github.com/user-attachments/files/21515066/F-019.Deviation.Justification.and.Acceptance.docx)
 * [F-020 Audit Report Template.docx](https://github.com/user-attachments/files/21515068/F-020.Audit.Report.Template.docx)
 * [F-021 Vendor Impartiality Assessment.docx](https://github.com/user-attachments/files/21515073/F-021.Vendor.Impartiality.Assessment.docx)
