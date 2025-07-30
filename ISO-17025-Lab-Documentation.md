@@ -8,7 +8,7 @@ The following documentation is used by the Texas A&M Center for Applied Communic
 * [F-003 Confidentiality Acknowledgement.docx](https://github.com/user-attachments/files/21514896/F-003.Confidentiality.Acknowledgement.docx)
 * [F-004 Impartiality Acknowledgement.docx](https://github.com/user-attachments/files/21514905/F-004.Impartiality.Acknowledgement.docx)
 * [F-005 Conflict of Interest Disclosure.docx](https://github.com/user-attachments/files/21514912/F-005.Conflict.of.Interest.Disclosure.docx)
-* [F-006 Annual Impartiality Risk Assessment (https://github.com/user-attachments/files/21514918/F-006.Annual.Impartiality.Risk.Assessment.docx).docx]
+* [F-006 Annual Impartiality Risk Assessment.docx](https://github.com/user-attachments/files/21514989/F-006.Annual.Impartiality.Risk.Assessment.docx)
 * [F-007 Project Impartiality Risk Assessment.docx](https://github.com/user-attachments/files/21514962/F-007.Project.Impartiality.Risk.Assessment.docx)
 * F-008 Impartiality Incident Assessment
 * F-009 Laboratory Concern Reporting Form
