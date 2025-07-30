@@ -30,79 +30,79 @@ The following documentation is used by the Texas A&M Center for Applied Communic
 * [F-025 Lab Services Request Intake.docx](https://github.com/user-attachments/files/21515085/F-025.Lab.Services.Request.Intake.docx)
 
 # Lists
-* L-001 Document Master List
-* L-002 Laboratory Terminology Master List
-* L-003 Laboratory Abbreviations Master List
+* [L-001 Document Master List.docx](https://github.com/user-attachments/files/21515098/L-001.Document.Master.List.docx)
+* [L-002 Laboratory Terminology Master List.docx](https://github.com/user-attachments/files/21515101/L-002.Laboratory.Terminology.Master.List.docx)
+* [L-003 Laboratory Abbreviations Master List.docx](https://github.com/user-attachments/files/21515114/L-003.Laboratory.Abbreviations.Master.List.docx)
 
 # Miscellaneous
-* MISC-001 Sample Training Completion Certificate
-* MISC-002 Commitment to Confidentiality
-* MISC-003 Legal Basis and Admin Structure
-* MISC-004 Laboratory Management Chart
-* MISC-005 Laboratory Location Chart
-* MISC-006 Personnel Lab Manager
-* MISC-007 Personnel Deputy Lab Manager
-* MISC-008 Personnel Testing Personnel
-* MISC-009 Personnel ITEC Management
-* MISC-010 Personnel Records Checklist
-* MISC-011 Laboratory Environment Considerations
-* MISC-012 Information Disclosure Notice
-* MISC-013 Incident Closed Notice
-* MISC-014 Internal Audit Guide
-* MISC-015 Management Review Guide
-* MISC-016 Notice of Pending Incident
-* MISC-017 Unauthorized Breach Notice
-* MISC-018 Maintenance Plan
-* MISC-019 Dot Compliance ISO 17025 Checklist
+* [MISC-001 Sample Training Completion Certificate.pdf](https://github.com/user-attachments/files/21515117/MISC-001.Sample.Training.Completion.Certificate.pdf)
+* [MISC-002 Commitment to Confidentiality.docx](https://github.com/user-attachments/files/21515120/MISC-002.Commitment.to.Confidentiality.docx)
+* [MISC-003 Legal Basis and Admin Structure.docx](https://github.com/user-attachments/files/21515134/MISC-003.Legal.Basis.and.Admin.Structure.docx)
+* [MISC-004 Laboratory Management Chart.docx](https://github.com/user-attachments/files/21515137/MISC-004.Laboratory.Management.Chart.docx)
+* [MISC-005 Laboratory Location Chart.docx](https://github.com/user-attachments/files/21515145/MISC-005.Laboratory.Location.Chart.docx)
+* [MISC-006 Personnel Lab Manager.docx](https://github.com/user-attachments/files/21515151/MISC-006.Personnel.Lab.Manager.docx)
+* [MISC-007 Personnel Deputy Lab Manager.docx](https://github.com/user-attachments/files/21515177/MISC-007.Personnel.Deputy.Lab.Manager.docx)
+* [MISC-008 Personnel Testing Personnel.docx](https://github.com/user-attachments/files/21515179/MISC-008.Personnel.Testing.Personnel.docx)
+* [MISC-009 Personnel ITEC Management.docx](https://github.com/user-attachments/files/21515184/MISC-009.Personnel.ITEC.Management.docx)
+* [MISC-010 Personnel Records Checklist.docx](https://github.com/user-attachments/files/21515186/MISC-010.Personnel.Records.Checklist.docx)
+* [MISC-011 Laboratory Environment Considerations.docx](https://github.com/user-attachments/files/21515192/MISC-011.Laboratory.Environment.Considerations.docx)
+* [MISC-012 Information Disclosure Notice.docx](https://github.com/user-attachments/files/21515196/MISC-012.Information.Disclosure.Notice.docx)
+* [MISC-013 Incident Closed Notice.docx](https://github.com/user-attachments/files/21515203/MISC-013.Incident.Closed.Notice.docx)
+* [MISC-014 Internal Audit Guide.docx](https://github.com/user-attachments/files/21515208/MISC-014.Internal.Audit.Guide.docx)
+* [MISC-015 Management Review Guide.docx](https://github.com/user-attachments/files/21515211/MISC-015.Management.Review.Guide.docx)
+* [MISC-016 Notice of Pending Incident.docx](https://github.com/user-attachments/files/21515212/MISC-016.Notice.of.Pending.Incident.docx)
+* [MISC-017 Unauthorized Breach Notice.docx](https://github.com/user-attachments/files/21515214/MISC-017.Unauthorized.Breach.Notice.docx)
+* [MISC-018 Maintenance Plan.docx](https://github.com/user-attachments/files/21515216/MISC-018.Maintenance.Plan.docx)
+* [MISC-019 Dot Compliance ISO 17025 Checklist.xlsx](https://github.com/user-attachments/files/21515217/MISC-019.Dot.Compliance.ISO.17025.Checklist.xlsx)
 
 # Normative References
-* NR-001 ISO 17025 Full Document
-* NR-002 TAMUS Ethics Policy
-* NR-003 TAMUS Privacy Policy
-* NR-004 A2LA R102 - Conditions for Accreditation
-* NR-005 A2LA R103 - General Requirements
-* NR-006 A2LA R105 - Accredited Status Control
-* NR-007 TAMUS Records Retention Schedule
+* [NR-001 ISO 17025 Full Document.pdf](https://github.com/user-attachments/files/21515224/NR-001.ISO.17025.Full.Document.pdf)
+* [NR-002 TAMUS Ethics Policy.pdf](https://github.com/user-attachments/files/21515227/NR-002.TAMUS.Ethics.Policy.pdf)
+* [NR-003 TAMUS Privacy Policy.pdf](https://github.com/user-attachments/files/21515228/NR-003.TAMUS.Privacy.Policy.pdf)
+* [NR-004 A2LA R102 - Conditions for Accreditation.pdf](https://github.com/user-attachments/files/21515229/NR-004.A2LA.R102.-.Conditions.for.Accreditation.pdf)
+* [NR-005 A2LA R103 - General Requirements.pdf](https://github.com/user-attachments/files/21515233/NR-005.A2LA.R103.-.General.Requirements.pdf)
+* [NR-006 A2LA R105 - Accredited Status Control.pdf](https://github.com/user-attachments/files/21515235/NR-006.A2LA.R105.-.Accredited.Status.Control.pdf)
+* [NR-007 TAMUS Records Retention Schedule.pdf](https://github.com/user-attachments/files/21515236/NR-007.TAMUS.Records.Retention.Schedule.pdf)
 
 # Policies
-* PLCY-001 Impartiality Policy
-* PLCY-002 Confidentiality Policy
-* PLCY-003 Quality Policy
-* PLCY-004 Records Retention Policy
+* [PLCY-001 Impartiality Policy.docx](https://github.com/user-attachments/files/21515246/PLCY-001.Impartiality.Policy.docx)
+* [PLCY-002 Confidentiality Policy.docx](https://github.com/user-attachments/files/21515250/PLCY-002.Confidentiality.Policy.docx)
+* [PLCY-003 Quality Policy.docx](https://github.com/user-attachments/files/21515253/PLCY-003.Quality.Policy.docx)
+* [PLCY-004 Records Retention Policy.docx](https://github.com/user-attachments/files/21515258/PLCY-004.Records.Retention.Policy.docx)
 
 # Quality Manual
-* QM-001 Laboratory Quality Manual
+* [QM-001 Laboratory Quality Manual.docx](https://github.com/user-attachments/files/21515264/QM-001.Laboratory.Quality.Manual.docx)
 
 # Records
-* REC-001 CPAR Tracking Log
-* REC-002 Laboratory Incident Log
-* REC-003 Laboratory Complaint Log
-* REC-004 Training Log
-* REC-005 Information Disclosure Log
-* REC-006 Personnel List
-* REC-007 Equipment List
-* REC-008 Laboratory Supplier Log
-* REC-009 Test Item Tracking Log
-* REC-010 Purchase Tracking Log
-* REC-011 Equipment Maintenance Log
+* [REC-001 CPAR Tracking Log.xlsx](https://github.com/user-attachments/files/21515278/REC-001.CPAR.Tracking.Log.xlsx)
+* [REC-002 Laboratory Incident Log.xlsx](https://github.com/user-attachments/files/21515280/REC-002.Laboratory.Incident.Log.xlsx)
+* [REC-003 Laboratory Complaint Log.xlsx](https://github.com/user-attachments/files/21515282/REC-003.Laboratory.Complaint.Log.xlsx)
+* [REC-004 Training Log.xlsx](https://github.com/user-attachments/files/21515288/REC-004.Training.Log.xlsx)
+* [REC-005 Information Disclosure Log.xlsx](https://github.com/user-attachments/files/21515291/REC-005.Information.Disclosure.Log.xlsx)
+* [REC-006 Personnel List.xlsx](https://github.com/user-attachments/files/21515292/REC-006.Personnel.List.xlsx)
+* [REC-007 Equipment List.xlsx](https://github.com/user-attachments/files/21515294/REC-007.Equipment.List.xlsx)
+* [REC-008 Laboratory Supplier Log.xlsx](https://github.com/user-attachments/files/21515296/REC-008.Laboratory.Supplier.Log.xlsx)
+* [REC-009 Test Item Tracking Log.xlsx](https://github.com/user-attachments/files/21515305/REC-009.Test.Item.Tracking.Log.xlsx)
+* [REC-010 Purchase Tracking Log.xlsx](https://github.com/user-attachments/files/21515311/REC-010.Purchase.Tracking.Log.xlsx)
+* [REC-011 Equipment Maintenance Log.xlsx](https://github.com/user-attachments/files/21515314/REC-011.Equipment.Maintenance.Log.xlsx)
 
 # Standard Operating Procedures
-* SOP-001 Impartiality Incident Response
-* SOP-002 Document Control and Management
-* SOP-003 Corrective and Preventive Actions (CAPA)
-* SOP-004 Training for Laboratory Personnel
-* SOP-005 Laboratory Complaint Handling
-* SOP-006 Purchase and Receipt of Supplies and Services
-* SOP-007 Control of Non-conforming Tests
-* SOP-008 Review of Requests, Quotes, & Contracts
-* SOP-009 Identification and Control of Lab Records
-* SOP-010 Handling of Test Items
-* SOP-011 Maintenance of Laboratory Equipment
-* SOP-012 Scheduling System for Tests
-* SOP-013 Accreditation Symbol Control
-* SOP-014 Laboratory Audits   
-* SOP-015 Laboratory Management Reviews 
-* SOP-016 Managing Confidentiality 
-* SOP-017 Personnel Life Cycle
-* SOP-018 Monitoring Validity
+* [SOP-001 Impartiality Incident Response.docx](https://github.com/user-attachments/files/21515324/SOP-001.Impartiality.Incident.Response.docx)
+* [SOP-002 Document Control and Management.docx](https://github.com/user-attachments/files/21515328/SOP-002.Document.Control.and.Management.docx)
+* [SOP-003 Corrective and Preventive Actions (CAPA).docx](https://github.com/user-attachments/files/21515330/SOP-003.Corrective.and.Preventive.Actions.CAPA.docx)
+* [SOP-004 Training for Laboratory Personnel.docx](https://github.com/user-attachments/files/21515335/SOP-004.Training.for.Laboratory.Personnel.docx)
+* [SOP-005 Laboratory Complaint Handling.docx](https://github.com/user-attachments/files/21515338/SOP-005.Laboratory.Complaint.Handling.docx)
+* [SOP-006 Purchase and Receipt of Supplies and Services.docx](https://github.com/user-attachments/files/21515341/SOP-006.Purchase.and.Receipt.of.Supplies.and.Services.docx)
+* [SOP-007 Control of Non-conforming Tests.docx](https://github.com/user-attachments/files/21515347/SOP-007.Control.of.Non-conforming.Tests.docx)
+* [SOP-008 Review of Requests, Quotes, & Contracts.docx](https://github.com/user-attachments/files/21515349/SOP-008.Review.of.Requests.Quotes.Contracts.docx)
+* [SOP-009 Identification and Control of Lab Records.docx](https://github.com/user-attachments/files/21515352/SOP-009.Identification.and.Control.of.Lab.Records.docx)
+* [SOP-010 Handling of Test Items.docx](https://github.com/user-attachments/files/21515357/SOP-010.Handling.of.Test.Items.docx)
+* [SOP-011 Maintenance of Laboratory Equipment.docx](https://github.com/user-attachments/files/21515362/SOP-011.Maintenance.of.Laboratory.Equipment.docx)
+* [SOP-012 Scheduling System for Tests.docx](https://github.com/user-attachments/files/21515365/SOP-012.Scheduling.System.for.Tests.docx)
+* [SOP-013 Accreditation Symbol Control.docx](https://github.com/user-attachments/files/21515367/SOP-013.Accreditation.Symbol.Control.docx)
+* [SOP-014 Laboratory Audits.docx](https://github.com/user-attachments/files/21515370/SOP-014.Laboratory.Audits.docx)
+* [SOP-015 Laboratory Management Reviews.docx](https://github.com/user-attachments/files/21515371/SOP-015.Laboratory.Management.Reviews.docx)
+* [SOP-016 Managing Confidentiality.docx](https://github.com/user-attachments/files/21515375/SOP-016.Managing.Confidentiality.docx)
+* [SOP-017 Personnel Life Cycle.docx](https://github.com/user-attachments/files/21515378/SOP-017.Personnel.Life.Cycle.docx)
+* [SOP-018 Monitoring Validity.docx](https://github.com/user-attachments/files/21515383/SOP-018.Monitoring.Validity.docx)
 
