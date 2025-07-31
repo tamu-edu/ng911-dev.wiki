@@ -1,7 +1,12 @@
 # ISO/IEC 17025
-The [ISO/IEC 17025](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) standard enables laboratories to demonstrate that they operate competently and generate valid results, thereby promoting confidence in their work both nationally and around the world.
+The [ISO/IEC 17025](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) standard enables laboratories to demonstrate that they operate competently and generate valid results, thereby promoting confidence in their work both nationally and around the world. It also helps facilitate cooperation between laboratories and other bodies by generating wider acceptance of results between countries. Test reports and certificates can be accepted from one country to another without the need for further testing, which, in turn, improves international trade.
 
-It also helps facilitate cooperation between laboratories and other bodies by generating wider acceptance of results between countries. Test reports and certificates can be accepted from one country to another without the need for further testing, which, in turn, improves international trade.
+# First ISO/IEC 17025 Lab for NG9-1-1
+The NG9-1-1 Conformance and Interoperability Testing Project from the [U.S. Department of Homeland Security Science and Technology Directorate](https://www.dhs.gov/science-and-technology) provided initial funding to develop an ISO/IEC 17025 Lab for NG9-1-1 to ensure that at least one such lab exists.  The project deliverables included:
+* Developing all the documentation necessary to become accredited, and share it publicly
+* Going through the audit process to obtain accreditation
+
+The [Texas A&M Center for Applied Communications and Networks (CACN)](http://cacn.tamus.edu) will be undergoing the requisite accreditation audit in the near future. CACN is making all of the documentation and training publicly available, so that other labs can use them to become accredited.
 
 # Accreditation Process
 The sequence of steps to become and remain an ISO accredited lab are:
@@ -12,6 +17,8 @@ The sequence of steps to become and remain an ISO accredited lab are:
       * Policies are defined for impartiality, confidentiality, and quality.
    1. Develop Standard Operating Procedures (SOPs)
       * Standard operating procedures are created for every aspect of the lab's operation.  Some examples include: documentation control and management, managing confidentiality, monitoring validity, handling of items to be tested, conducting the tests, and more.
+   1. Develop Supporting Documents
+      * Forms, Lists, Logs, and other miscellaneous documents are created to support the Standard Operating Procedures. 
    1. Develop Training and Train the Staff
       * Training modules are developed, and the lab staff is trained on all the policies and procedures.
 1. Operate the Lab
@@ -20,6 +27,3 @@ The sequence of steps to become and remain an ISO accredited lab are:
    * An approved ISO auditor visits the lab in person and confirms that the lab is operating according to the defined policies and procedures.
 1. Repeat
    * Accredited labs must undergo regular audits every few years to maintain their accreditation.
-
-# Application to NG9-1-1
-As part of its NG9-1-1 Conformance and Interoperability Testing Program, the U.S. Department of Homeland Security has funded the Texas A&M Center for Applied Communications and Networks (CACN) to become an accredited NG9-1-1 test lab. CACN is making all of the documentation and training publicly available, so that other labs can use them to become accredited.
