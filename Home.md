@@ -6,21 +6,24 @@ The NG9-1-1 Conformance and Interoperability Program will deliver conformance, i
 * [Project News](https://github.com/tamu-edu/ng911-dev/wiki/Project-News)
 
 # NG9-1-1 Test Suite
-* Conformance Testing
+## Conformance Testing
   * [Overview](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Overview)
   * [Requirements](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Requirements)
   * [Test Descriptions](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Test-Descriptions)
   * [Test Software](https://github.com/tamu-edu/ng911-dev/wiki/Conformance-Testing-Software)
-* Interoperability Testing
+## Interoperability Testing
   * [Overview](https://github.com/tamu-edu/ng911-dev/wiki/Interoperability-Testing-Overview)
-* End-to-End Testing
+## End-to-End Testing
   * [Overview](https://github.com/tamu-edu/ng911-dev/wiki/End%E2%80%90to%E2%80%90End-Testing-Overview)
-* Community Engagement
+## Community Engagement
   * [Interoperability Task Force](https://github.com/tamu-edu/ng911-dev/wiki/NG9%E2%80%901%E2%80%901-Interoperability-Task-Force)
   * [GitHub](https://github.com/tamu-edu/ng911-dev/wiki/GitHub-Usage)
 
 # NG9-1-1 ISO 17025 Laboratory
+## Using the Lab
+* [Process](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Process)
+* [Contact](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Contact)
+## Becoming a Lab
 * [Overview](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Overview)
 * [Documentation](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Documentation)
 * [Training](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Training)
-* [Contact](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Contact)
