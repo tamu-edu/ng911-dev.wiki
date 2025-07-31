@@ -25,7 +25,6 @@ $ sudo apt install -y pkg-config dh-autoreconf ncurses-dev build-essential libgs
 ```
 Clone the SIPp repository and guild SIPp.
 ```
-$ cd ./ng911-exp/test_suite
 $ git clone https://github.com/SIPp/sipp.git
 $ cd sipp
 $ cmake . -DUSE_SSL=1 -DUSE_SCTP=1 -DUSE_PCAP=1 -DUSE_GSL=1
