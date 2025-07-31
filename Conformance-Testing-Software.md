@@ -3,7 +3,7 @@ The test suite can be found in the "Code" section of the repository.
 
 # Hardware/Virtual Machine
   * 2 CPU/vCPU
-  * >2GB recommended
+  * Minimum 2GB recommended
   * >50GB storage (dependent expected report volume/retention policy)
 
 # Operating System
