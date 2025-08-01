@@ -1,3 +1,8 @@
+**2025-07-31:** Software ready to use; ISO lab information available
+* Information about the NG9-1-1 Conformance and interoperability Testing Program posted to the wiki.
+* Conformance testing software posted to the repo and ready for use by the NG9-1-1 community. Instructions posted to the wiki.
+* ISO/IEC 17025 laboratory information posted to the Wiki, including how to use the lab and all lab operational documentation.
+
 **2025-07-28**
 * Presentation to the NG9-1-1 Interoperability Task Force on status of the project.  Deliverables for Thursday, 2025-07-31 are:
   * Test Suite software will be posted to this code repository
