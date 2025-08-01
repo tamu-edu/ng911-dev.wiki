@@ -2,4 +2,4 @@ End-to-End Testing is the testing of a complete system or solution from the pers
 
 The following diagram depicts an end-to-end NG9-1-1 call scenario testing that is planned for this project:
 
-<img width="1000" height="693" alt="image" src="https://github.com/user-attachments/assets/233c5ce8-9a74-4b30-bc56-f8b9863c20a8" />
+<img width="900" height="623" alt="E2E_Test" src="https://github.com/user-attachments/assets/cf037d1f-0954-41fb-9907-a5df57d2e355" />
