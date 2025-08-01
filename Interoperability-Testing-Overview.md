@@ -6,7 +6,6 @@ An objective of the NG9-1-1 Interoperability Testing Program is to make interope
 
 The diagram below is a simplified visual representation of the idea.  A more complex diagram can be found in the above-referenced ETSI Guide.
 
-<img width="1000" height="199" alt="image" src="https://github.com/user-attachments/assets/0be816fe-0c15-4a52-b56a-32e8469b2962" />
-
+<img width="1000" height="199" alt="Interop_Test" src="https://github.com/user-attachments/assets/4330c530-e9b2-4988-9bf9-dc22379cc048" />
 
 The interoperability test system adds the ability to test multiple Devices Under Test (DUTs) operating together as a System Under Test (SUT).  Theoretically, the number of DUTs could be extended, allowing the test system to be extended to support automated end-to-end testing.
