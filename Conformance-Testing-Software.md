@@ -5,7 +5,7 @@ The test suite can be found in the "Code" section of the repository.
 ## Hardware/Virtual Machine
   * 2 CPU/vCPU
   * Minimum 2GB recommended
-  * Minimum 50GB storage (dependent on expected report volume/retention policy)
+  * Minimum 50GB storage (dependent on expected log level/report volume/retention policy)
 
 ## Operating System
   * Ubuntu 24.04 LTS is recommended.
