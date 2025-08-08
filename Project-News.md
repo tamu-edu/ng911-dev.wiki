@@ -1,6 +1,6 @@
-**2025-07-31:** v4.0.0 Released; Test Suite validated and ready to use; ISO lab information available
+**2025-07-31:**
+* v4.0.0 of the test suite software validated and posted to the repository and ready for use by the NG9-1-1 community.  Instructions posted to the wiki.
 * Information about the NG9-1-1 Conformance and interoperability Testing Program posted to the wiki.
-* Conformance testing software v4.0.0 posted to the repo and ready for use by the NG9-1-1 community. Instructions posted to the wiki.
 * ISO/IEC 17025 laboratory information posted to the Wiki, including how to use the lab and all lab operational documentation.
 
 **2025-07-28**
@@ -9,5 +9,5 @@
   * ISO 17025 Lab documentation will be posted to this wiki
 
 **2025-04-30**
-* Preliminary version of Test Suite software posted to the wiki.
+* Preliminary version of Test Suite software posted to the repository.
 * This version is untested and undocumented.  Validation and documentation to follow.
