@@ -1,8 +1,8 @@
 #### 2025-08-08
-* v4.0.1 of the test suite was released. This is a patch release that has some important fixes for the reporting function, plus some minor fixes to some of the tests.
+* [v4.0.1](https://github.com/tamu-edu/ng911-dev/releases/tag/v4.0.1) of the test suite was released. This is a patch release that has some important fixes for the reporting function, plus some minor fixes to some of the tests.
 
 #### 2025-07-31
-* v4.0.0 of the test suite software validated and posted to the repository and ready for use by the NG9-1-1 community.  Instructions posted to the wiki.
+* [v4.0.0](https://github.com/tamu-edu/ng911-dev/releases/tag/v4.0.0) of the test suite software validated and posted to the repository and ready for use by the NG9-1-1 community.  Instructions posted to the wiki.
 * Information about the NG9-1-1 Conformance and interoperability Testing Program posted to the wiki.
 * ISO/IEC 17025 laboratory information posted to the Wiki, including how to use the lab and all lab operational documentation.
 
