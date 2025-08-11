@@ -23,7 +23,7 @@ $ cd test_suite
 $ pip install -r requirements.txt
 ```
 
-## Selecting a Specific Version
+## Installing a Specific Version
 We recommend always using the most recent version.  But if you need to use an older version, you can:
 * Visit the [Releases](https://github.com/tamu-edu/ng911-dev/releases) page.
 * Download and unpack the .zip or .tar.gz file
