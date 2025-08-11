@@ -11,6 +11,7 @@ The Test Suite includes a set of services and test cases.  The services include:
 The test cases perform the actions defined in the Test Descriptions to verify that the Device Under Test conforms to the Requirements.
 
 # Installation Procedure
+## Cloning the Latest Version 
 Installation of the test suite is simple:
 * Clone the repository to a local directory
 * Install the required Python modules
@@ -21,3 +22,9 @@ $ git clone https://github.com/tamu-edu/ng911-dev
 $ cd test_suite
 $ pip install -r requirements.txt
 ```
+
+## Selecting a Specific Version
+We recommend always using the most recent version.  But if you need to use an older version, you can:
+* Visit the [Releases](https://github.com/tamu-edu/ng911-dev/releases) page.
+* Download and unpack the .gz or .tar.gz file
+* Install the required Python modules
