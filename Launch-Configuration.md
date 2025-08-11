@@ -9,8 +9,8 @@ Copy the file to a convenient location on your machine that will not be overwrit
 # launch_config.yaml
 The lab info file contains identification information about the test campaign, including:
 * Report Files
-  * Output directory
-  * Report filename and destination directory name components
+  * Main output directory
+  * Report filename and components of destination directory name for this test campaign
   * Report types (docx, pdf, xml, jason, csv, ...)
 * Identity information
   * Lab engineer
