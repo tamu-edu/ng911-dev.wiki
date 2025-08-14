@@ -22,7 +22,10 @@ The NENA i3 standard specifies mandatory requirements, recommendations, and opti
   * MAY, OPTIONAL: means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item. An implementation which does not include a particular option “must” be prepared to interoperate with another implementation which does include the option, though perhaps with reduced functionality. In the same vein an implementation which does include a particular option “must” be prepared to interoperate with another implementation which does not include the option (except, of course, for the feature the option provides.)
 
 # NG9-1-1 Functional Element (FE) Conformance Requirements
-This project will initially focus on conformance testing of the following nine Functional Elements (FEs).  The list of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  The files for each FE are listed below:
+This project will initially focus on conformance testing of the following nine Functional Elements (FEs).  
+
+## Validated with the NG9-1-1 Interoperability Task Force
+The following lists of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  The files for each FE are listed below:
 
 * LIS - Location Information Server
   * [LIS_Requirements_v20250813.xlsx](https://github.com/user-attachments/files/21757284/LIS_Requirements_v20250813.xlsx)
@@ -44,3 +47,22 @@ This project will initially focus on conformance testing of the following nine F
   * [CHE_Requirements_v20250813.xlsx](https://github.com/user-attachments/files/21757318/CHE_Requirements_v20250813.xlsx)
 
 The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
+
+## Work In Progress
+The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  It includes the following enhancements:
+* Consolidates the mandatory requirements from above separate spreadsheets into a single workbook, with separate tabs/spreadsheets for each functional element
+  * Recommendations, options, and requests for clarification are not yet included
+* Reformats all spreadsheets to have the same columns, in the same order
+* Reorganizes the columns so that the same spreadsheet can serve as the requirements list *and* the SCS/ICS form, simply by hiding some columns
+* Identifies the discrete FE types where FE categories were previously listed
+  * For example, "all SIP FEs" is converted to a discrete list
+* Copies or moves the requirements to their correct tab/spreadsheet
+* Clarifies and corrects some categorizations of Testable/Dynamic vs Non-testable/Static
+* Clarifies and corrects some categorizations of Basic vs Advanced
+* Identifies how testing could be accomplished for some requirements (more to follow)
+* Tallies some statistics about numbers of requirements for each FE and overall
+
+This document is changing daily.  Updates will be posted occasionally.
+
+SCS/ICS
+* [SCS_ICS_v250814-1628.xlsx](https://github.com/user-attachments/files/21780859/SCS_ICS_v250814-1628.xlsx)
