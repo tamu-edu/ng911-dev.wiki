@@ -48,8 +48,8 @@ The following lists of Requirements, Recommendations, and Options for each of th
 
 The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
 
-## Work In Progress
-The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  It includes the following enhancements:
+## SCS/ICS (Work In Progress)
+The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  This document converts the requirements spreadsheets into a System Conformance Statement (SCS) and Implementation Conformance Statements (ICS).  It includes the following enhancements:
 * Consolidates the mandatory requirements from above separate spreadsheets into a single workbook, with separate tabs/spreadsheets for each functional element
   * Recommendations, options, and requests for clarification are not yet included
 * Reformats all spreadsheets to have the same columns, in the same order
