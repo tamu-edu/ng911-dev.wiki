@@ -49,8 +49,8 @@ The following lists of Requirements, Recommendations, and Options for each of th
 The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
 
 ## SCS/ICS (Work In Progress)
-The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  This document converts the requirements spreadsheets into a System Conformance Statement (SCS) and Implementation Conformance Statements (ICS).  It includes the following enhancements:
-* Consolidates the mandatory requirements from above separate spreadsheets into a single workbook, with separate tabs/spreadsheets for each functional element
+The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  This document converts the requirements spreadsheets into a combined System Conformance Statement (SCS) and Implementation Conformance Statements (ICS).  It includes the following enhancements:
+* Consolidates the mandatory requirements from the above separate spreadsheets into a single workbook, with separate tabs/spreadsheets for each functional element
   * Recommendations, options, and requests for clarification are not yet included
 * Reformats all spreadsheets to have the same columns, in the same order
 * Reorganizes the columns so that the same spreadsheet can serve as the requirements list *and* the SCS/ICS form, simply by hiding some columns
@@ -62,7 +62,7 @@ The following version of the requirements is currently a work in progress and ha
 * Identifies how testing could be accomplished for some requirements (more to follow)
 * Tallies some statistics about numbers of requirements for each FE and overall
 
-This document is changing daily.  Updates will be posted occasionally.
+This document is actively been updated and is changing daily.  Updates will be posted occasionally.
 
 SCS/ICS
 * [SCS_ICS_v250814-1628.xlsx](https://github.com/user-attachments/files/21780859/SCS_ICS_v250814-1628.xlsx)
