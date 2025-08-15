@@ -1,3 +1,6 @@
+#### 2025-08-14
+* [v4.0.2](https://github.com/tamu-edu/ng911-dev/releases/tag/v4.0.2) of the test suite was released. This is a patch release that has some minor fixes to some of the tests.
+
 #### 2025-08-08
 * [v4.0.1](https://github.com/tamu-edu/ng911-dev/releases/tag/v4.0.1) of the test suite was released. This is a patch release that has some important fixes for the reporting function, plus some minor fixes to some of the tests.
 
