@@ -62,7 +62,7 @@ The following version of the requirements is currently a work in progress and ha
 * Identifies how testing could be accomplished for some requirements (more to follow)
 * Tallies some statistics about numbers of requirements for each FE and overall
 
-This document is actively being updated and changes frequently.  Updates will be posted occasionally.
+This document is actively being updated.  New versions will be posted as major changes are completed.
 
 SCS/ICS
 * [SCS_ICS_v250814-1628.xlsx](https://github.com/user-attachments/files/21780859/SCS_ICS_v250814-1628.xlsx)
