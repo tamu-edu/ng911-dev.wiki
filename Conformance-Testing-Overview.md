@@ -1,7 +1,7 @@
 Conformance Testing is the testing of a device or system against a standard.  The objective in the NG9-1-1 Interoperability Testing Program is to determine if an NG9-1-1 functional element is compliant with the requirements set forth in the NG9-1-1 standards.  The scope of a conformance test is limited to a single functional element. For example, an Emergency Services Routing Proxy (ESRP) functional element is tested to determine if it satisfies all the requirements found in the NG9-1-1 standards that apply to that functional element. 
 
 # Scope
-The testing program is envisioned to cover eventually cover all NG9-1-1 function elements. The scope of this initial project covers the following functional elements:
+The testing program is envisioned to eventually cover all NG9-1-1 function elements. The scope of this initial project covers the following functional elements:
 * Location Information Server (LIS)
 * Border Control Function (BCF)
 * Emergency Services Routing Proxy (ESRP)
