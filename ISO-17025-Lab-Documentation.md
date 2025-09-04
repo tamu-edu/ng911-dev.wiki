@@ -105,4 +105,6 @@ The following documentation is used by the Texas A&M Center for Applied Communic
 * [SOP-016 Managing Confidentiality.docx](https://github.com/user-attachments/files/21515375/SOP-016.Managing.Confidentiality.docx)
 * [SOP-017 Personnel Life Cycle.docx](https://github.com/user-attachments/files/21515378/SOP-017.Personnel.Life.Cycle.docx)
 * [SOP-018 Monitoring Validity.docx](https://github.com/user-attachments/files/21515383/SOP-018.Monitoring.Validity.docx)
+* [SOP-019 Test Execution.docx](https://github.com/user-attachments/files/22143368/SOP-019.Test.Execution.docx)
+
 
