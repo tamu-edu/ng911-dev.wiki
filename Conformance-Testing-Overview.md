@@ -28,4 +28,4 @@ Advanced conformance tests typically involve a more complicated dialog between d
 
 <img width="430" height="235" alt="Advanced_Test" src="https://github.com/user-attachments/assets/b2d7e515-f29b-4214-a4bb-62f116cc1709" />
 
-The conformance testing system behaves like three FEs: FE1, FE2, and FE3. FE1 sends the DUT a stimulus message.  The DUT performs some action with FE2, followed by some action with FE3, then returns an answer to FE1. The testing system checks that all interactions of the DUT with FE1, FE2, and FE3 are valid and declares a verdict.
+The conformance testing system behaves like three FEs: FE1, FE2, and FE3. FE1 sends the DUT a stimulus message.  The DUT performs some action with FE2, followed by some action with FE3, then returns an answer to FE1. The testing system checks that the interactions of the DUT with FE1, FE2, and FE3 are valid and declares a verdict.
