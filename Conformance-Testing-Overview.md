@@ -9,7 +9,7 @@ The testing program is envisioned to eventually cover all NG9-1-1 function eleme
 * Location Validate Function (LVF)
 * Bridge
 * Logging Service
-* Policy Story
+* Policy Story (PS)
 * Call Handling Functional Element (CHFE)
 
 # **Basic vs. Advanced Conformance Tests**
