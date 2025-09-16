@@ -22,7 +22,7 @@ Use the [Contact Form](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-
 
 # Step 6: Configure the Functional Element(s)
 * Based on the type of FE to be tested, the lab will provide a lab configuration file, which contains hostnames, IP addresses, default gateways, DNS and NTP server addresses, and other information needed to configure the FE to operate in the testbed.
-* The lab client will configure their FE to operate in the lab testbed environment.
+* The lab client will configure their FE using the lab configuration file to operate in the lab testbed environment.
 
 # Step 7: Submit the Functional Element(s) to the Lab
 Most FEs will be provided to the lab as virtual machines.  
