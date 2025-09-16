@@ -21,7 +21,7 @@ Use the [Contact Form](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-
 * The lab will request a completed System Conformance Statement / Implementation Conformance Statement (SCS/ICS), which identifies the type of FE to be tested, and contains a list of requirements for that FE and a space to indicate whether the FE conforms to each requirement or not.
 
 # Step 6: Configure the Functional Element(s)
-* The lab will provide a lab configuration file, which contains hostnames, IP addresses, default gateways, DNS and NTP server addresses, and other information needed to configure the FE to operate in the testbed.
+* Based on the type of FE to be tested, the lab will provide a lab configuration file, which contains hostnames, IP addresses, default gateways, DNS and NTP server addresses, and other information needed to configure the FE to operate in the testbed.
 * The lab client will configure their FE to operate in the lab testbed environment.
 
 # Step 7: Submit the Functional Element(s) to the Lab
