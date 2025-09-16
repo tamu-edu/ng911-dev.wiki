@@ -31,4 +31,5 @@ Most FEs will be provided to the lab as virtual machines.
 The lab will usually need to communicate with your support engineer during the testing process. 
 
 # Step 9: Share the Results
-The ISO lab will never share the results of a test it conducts except with the lab client.  But the lab client can use the test report any way it sees fit. For example, a sales prospect may require a vendor to show their test report.  Or a vendor may proactively show the report to a sales prospect as a differentiator. 
+* The ISO lab will only share the results of the test with the lab client.  
+* The lab client can use the test report any way it sees fit. For example, a sales prospect may require a vendor to show their test report.  Or a vendor may proactively show the report to a sales prospect as a differentiator. 
