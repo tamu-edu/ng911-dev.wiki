@@ -17,10 +17,12 @@ Information about the Test Suite can be found [here](https://github.com/tamu-edu
 Use the [Contact Form](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Contact) to make contact with the lab.
 
 # Step 5: Complete the Paperwork
-The lab will have some paperwork to complete, include a System Conformance Statement and an Implementation Conformance Statement.
+* The lab will have some administration paperwork to complete.
+* The lab will request a completed System Conformance Statement / Implementation Conformance Statement (SCS/ICS), which identifies the type of FE to be tested, and contains a list of requirements for that FE and a space to indicate whether the FE conforms to each requirement or not.
 
 # Step 6: Configure the Functional Element(s)
-The lab will provide configuration information, such as IP addresses, default gateways, X.509 certificates, etc., which can be used to configure the device to operate in the lab environment.
+* The lab will provide a lab configuration file, which contains hostnames, IP addresses, default gateways, DNS and NTP server addresses, and other information needed to configure the FE to operate in the testbed.
+* The vendor will configure their FE to operate in the lab testbed environment.
 
 # Step 7: Submit the Functional Element(s) to the Lab
 Most FEs will be provided to the lab as virtual machines.  
