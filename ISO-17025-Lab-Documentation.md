@@ -1,6 +1,7 @@
 The following documentation is used by the Texas A&M Center for Applied Communications and Networks for ISO/IEC 17025 accredited lab operations. 
 
-**To Get Started:** Please refer to the [Quality Manual](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Documentation#quality-manual) which provides direction and guidelines for the relevant resources. 
+# Getting Started
+Please refer to the [Quality Manual](https://github.com/tamu-edu/ng911-dev/wiki/ISO-17025-Lab-Documentation#quality-manual) which provides direction and guidelines for the relevant resources. 
 
 # Forms
 * [F-001 Complaint Processing Form.docx](https://github.com/user-attachments/files/21514843/F-001.Complaint.Processing.Form.docx)
