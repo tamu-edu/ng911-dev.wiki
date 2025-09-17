@@ -5,7 +5,7 @@ But there are cases where a vendor or a 9-1-1 authority may wish to perform inte
 
 An objective of the NG9-1-1 Interoperability Testing Program is to make interoperability testing between two or more vendors much more affordable and repeatable. To accomplish this, the test suite is being designed using some ideas published by the [European Telecommunications Standards Institute (ETSI)](https://www.etsi.org) in [ETSI EG 202 810](https://www.etsi.org/deliver/etsi_eg/202800_202899/202810/01.01.01_60/eg_202810v010101p.pdf).
 
-The diagram below is a simplified visual representation of the idea.  A more complex diagram can be found in the above-referenced ETSI Guide.
+The diagram below is a simplified visual representation of the idea.  A more complete (and also complex) diagram can be found in the above-referenced ETSI Guide.
 
 <img width="1000" height="199" alt="Interop_Test" src="https://github.com/user-attachments/assets/4330c530-e9b2-4988-9bf9-dc22379cc048" />
 
