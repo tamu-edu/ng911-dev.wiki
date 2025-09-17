@@ -9,7 +9,7 @@ The diagram below is a simplified visual representation of the idea.  A more com
 
 <img width="1000" height="199" alt="Interop_Test" src="https://github.com/user-attachments/assets/4330c530-e9b2-4988-9bf9-dc22379cc048" />
 
-The interoperability test system adds the ability to test multiple Devices Under Test (DUTs) operating together as a System Under Test (SUT).  Theoretically, the number of DUTs could be extended, allowing the test system to be extended to support automated end-to-end testing.
+The interoperability test system adds the ability to test multiple Devices Under Test (DUTs) operating together as a System Under Test (SUT).  Theoretically, the number of DUTs could be extended, allowing the test system to be extended to include an entire set of Next Generation Core Services (NGCS) and support automated end-to-end testing.
 
 # Interoperability Criteria
 There are currently no criteria defined for testing interoperability of NG9-1-1 solutions.  But because the project is expected to test both interoperability and end-to-end call flows, the Texas A&M team took each of the end-to-end call flows and defined the individual steps, so that the result could be used to establish interoperability requirements.  The following document summarizes the current status of that work.
