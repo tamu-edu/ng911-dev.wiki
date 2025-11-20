@@ -53,7 +53,7 @@ The following version of the requirements is currently a work in progress and ha
 * Consolidates the individual requirements spreadsheets above into a single workbook, containing
   * An "Instructions" tab, which tells the user how to fill out the rest of the workbook
   * An "SCS" tab, which is the System Conformance Statement that the lab client will fill out for each system tested
-  * Separate "ICS" tabs for each functional element.  These are the Implementation Conformance Statements
+  * Separate "ICS" tabs for each functional element.  These are the Implementation Conformance Statements. It is possible for a System to have more than one Implementation. For example, a vendor might choose to include both ESRP and Policy Store functionality in one system.
     * All mandatory requirements for FE type <FE> can be found on the ICS_<FE> tabs
     * These have been reviewed, deduped, and categorized for test implementation
   * Recommended and optional requirements can be found on the RO_* tabs. The have not yet been reviewed in detail.
