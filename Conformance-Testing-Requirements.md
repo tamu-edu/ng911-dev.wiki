@@ -59,8 +59,8 @@ The following version of the requirements is currently a work in progress and ha
   * Recommended and optional requirements can be found on the RO_* tabs. They have not yet been reviewed in detail.
   * Requests for clarification are not yet included
 * The SCS and ICS_* tabs are set up for use by the ISO test lab
-  * By hiding the columns to the right of the "Conform Y/N" column, it is ready for a lab client to fill in
-* Tallies some statistics about numbers of requirements for each FE and overall
+  * By hiding the columns to the right of the "Conform Y/N" column, and the rows at the bottom that are not applicable (such as "Out of Scope", "Deleted", etc.) it is ready for a lab client to fill in.
+* Tallies some statistics about numbers of requirements for each FE and overall in the Stats tab.
 
 This document is actively being updated.  New versions will be posted as major changes are completed.
 
