@@ -66,3 +66,5 @@ This document is actively being updated.  New versions will be posted as major c
 
 SCS/ICS
 * [SCS_ICS_v250814-1628.xlsx](https://github.com/user-attachments/files/21780859/SCS_ICS_v250814-1628.xlsx)
+
+* [SCS_ICS_v251118-0905.xlsx](https://github.com/user-attachments/files/23664166/SCS_ICS_v251118-0905.xlsx)
