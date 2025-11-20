@@ -50,21 +50,19 @@ The initial focus of testing will be on Normative Requirements for these functio
 
 ## SCS/ICS (Work In Progress)
 The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  This document converts the requirements spreadsheets into a combined System Conformance Statement (SCS) and Implementation Conformance Statements (ICS).  It includes the following enhancements:
-* Consolidates the mandatory requirements from the above separate spreadsheets into a single workbook, with separate tabs/spreadsheets for each functional element
-  * Recommendations, options, and requests for clarification are not yet included
-* Reformats all spreadsheets to have the same columns, in the same order
-* Reorganizes the columns so that the same spreadsheet can serve as the requirements list *and* the SCS/ICS form, simply by hiding some columns
-* Identifies the discrete FE types where FE categories were previously listed
-  * For example, "all SIP FEs" is converted to a discrete list
-* Copies or moves the requirements to their correct tab/spreadsheet
-* Clarifies and corrects some categorizations of Testable/Dynamic vs Non-testable/Static
-* Clarifies and corrects some categorizations of Basic vs Advanced
-* Identifies how testing could be accomplished for some requirements (more to follow)
+* Consolidates the individual requirements spreadsheets above into a single workbook, containing
+  * An "Instructions" tab, which tells the user how to fill out the rest of the workbook
+  * An "SCS" tab, which is the System Conformance Statement that the lab client will fill out for each system tested
+  * Separate "ICS" tabs for each functional element.  These are the Implementation Conformance Statements
+    * All mandatory requirements for FE type <FE> can be found on the ICS_<FE> tabs
+    * These have been reviewed, deduped, and categorized for test implementation
+  * Recommended and optional requirements can be found on the RO_* tabs. The have not yet been reviewed in detail.
+  * Requests for clarification are not yet included
+* The SCS and ICS_* tabs are set up for use by the ISO test lab
+  * By hiding the columns to the right of the "Conform Y/N" column, it is ready for a lab client to fill in
 * Tallies some statistics about numbers of requirements for each FE and overall
 
 This document is actively being updated.  New versions will be posted as major changes are completed.
 
 SCS/ICS
-* [SCS_ICS_v250814-1628.xlsx](https://github.com/user-attachments/files/21780859/SCS_ICS_v250814-1628.xlsx)
-
 * [SCS_ICS_v251118-0905.xlsx](https://github.com/user-attachments/files/23664166/SCS_ICS_v251118-0905.xlsx)
