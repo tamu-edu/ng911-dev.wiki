@@ -56,7 +56,7 @@ The following version of the requirements is currently a work in progress and ha
   * Separate "ICS" tabs for each functional element.  These are the Implementation Conformance Statements. It is possible for a System to have more than one Implementation. For example, a vendor might choose to include both ESRP and Policy Store functionality in one system.
     * All mandatory requirements for FE type "XXX" can be found on the ICS_XXX tab.
     * These have been reviewed, deduped, and categorized for test implementation
-  * Recommended and optional requirements can be found on the RO_* tabs. The have not yet been reviewed in detail.
+  * Recommended and optional requirements can be found on the RO_* tabs. They have not yet been reviewed in detail.
   * Requests for clarification are not yet included
 * The SCS and ICS_* tabs are set up for use by the ISO test lab
   * By hiding the columns to the right of the "Conform Y/N" column, it is ready for a lab client to fill in
