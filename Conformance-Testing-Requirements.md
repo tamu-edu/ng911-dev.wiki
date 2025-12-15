@@ -16,7 +16,7 @@ The NENA i3 standard specifies mandatory requirements, recommendations, and opti
   * MUST, SHALL, REQUIRED: means that the definition is an absolute requirement of the specification.
   * MUST NOT, SHALL NOT: means that the definition is an absolute prohibition of the specification.
 * Recommendations
-  * SHOULD, RECOMMENDED: means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be undestood and carefully weighed before choosing a different course.
+  * SHOULD, RECOMMENDED: means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.
   * SHOULD NOT, NOT RECOMMENDED: means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.
 * Options
   * MAY, OPTIONAL: means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item. An implementation which does not include a particular option “must” be prepared to interoperate with another implementation which does include the option, though perhaps with reduced functionality. In the same vein an implementation which does include a particular option “must” be prepared to interoperate with another implementation which does not include the option (except, of course, for the feature the option provides.)
@@ -24,7 +24,28 @@ The NENA i3 standard specifies mandatory requirements, recommendations, and opti
 # NG9-1-1 Functional Element (FE) Conformance Requirements
 This project will initially focus on conformance testing of the following nine Functional Elements (FEs).  
 
-## Validated with the NG9-1-1 Interoperability Task Force
+## System Conformance Statement / Implementation Conformance Statement (SCS/ICS)
+The System Conformance Statement / Implementation Conformance Statement (SCS/ICS) spreadsheets contain the same requirements that were originally identified in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/) (ITF). The original spreadsheets (below) have been combined into a single workbook that can be used by the ITF and the ISO test lab.  The ITF uses the full spreadsheets.  The ISO test lab will use a portion of the spreadsheets.  The use of the same spreadsheets for both activities creates a "single source of truth".
+
+The SCS/ICS contains the following enhancements:
+* Consolidates the individual requirements spreadsheets above into a single workbook, containing
+  * An "Instructions" tab, which tells the user how to fill out the rest of the workbook
+  * An "SCS" tab, which is the System Conformance Statement that the lab client will fill out for each system tested
+  * Separate "ICS" tabs for each functional element.  These are the Implementation Conformance Statements. It is possible for a System to have more than one Implementation. For example, a vendor might choose to include both ESRP and Policy Store functionality in one system.
+    * All mandatory requirements for FE type "XXX" can be found on the ICS_XXX tab.
+    * These have been reviewed, deduped, and categorized for test implementation
+  * Recommended and optional requirements can be found on the RO_* tabs. They have not yet been reviewed in detail.
+  * Requests for clarification that were sent to the i3 committee are incorporated as they come back.
+* The SCS and ICS_* tabs are set up for use by the ISO test lab
+  * By hiding the columns to the right of the "Conform Y/N" column, and the rows at the bottom that are not applicable (such as "Out of Scope", "Deleted", etc.) it is ready for a lab client to fill in.
+* Tallies some statistics about numbers of requirements for each FE and overall in the Stats tab.
+
+This document is actively being updated.  New versions will be posted as major changes are completed. The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
+
+SCS/ICS
+* [SCS_ICS_v251209-1308.xlsx](https://github.com/user-attachments/files/24169525/SCS_ICS_v251209-1308.xlsx)
+
+## Original Requirements Spreadsheets from the Interoperability Task Force (ITF)
 The following lists of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  The files for each FE are listed below:
 
 * LIS - Location Information Server
@@ -46,23 +67,3 @@ The following lists of Requirements, Recommendations, and Options for each of th
 * CHE - Call Handling Equipment
   * [CHE_Requirements_v20250813.xlsx](https://github.com/user-attachments/files/21757318/CHE_Requirements_v20250813.xlsx)
 
-The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
-
-## SCS/ICS (Work In Progress)
-The following version of the requirements is currently a work in progress and has not yet been validated by the NG9-1-1 ITF.  This document converts the requirements spreadsheets into a combined System Conformance Statement (SCS) and Implementation Conformance Statements (ICS).  It includes the following enhancements:
-* Consolidates the individual requirements spreadsheets above into a single workbook, containing
-  * An "Instructions" tab, which tells the user how to fill out the rest of the workbook
-  * An "SCS" tab, which is the System Conformance Statement that the lab client will fill out for each system tested
-  * Separate "ICS" tabs for each functional element.  These are the Implementation Conformance Statements. It is possible for a System to have more than one Implementation. For example, a vendor might choose to include both ESRP and Policy Store functionality in one system.
-    * All mandatory requirements for FE type "XXX" can be found on the ICS_XXX tab.
-    * These have been reviewed, deduped, and categorized for test implementation
-  * Recommended and optional requirements can be found on the RO_* tabs. They have not yet been reviewed in detail.
-  * Requests for clarification are not yet included
-* The SCS and ICS_* tabs are set up for use by the ISO test lab
-  * By hiding the columns to the right of the "Conform Y/N" column, and the rows at the bottom that are not applicable (such as "Out of Scope", "Deleted", etc.) it is ready for a lab client to fill in.
-* Tallies some statistics about numbers of requirements for each FE and overall in the Stats tab.
-
-This document is actively being updated.  New versions will be posted as major changes are completed.
-
-SCS/ICS
-* [SCS_ICS_v251118-0905.xlsx](https://github.com/user-attachments/files/23664166/SCS_ICS_v251118-0905.xlsx)
