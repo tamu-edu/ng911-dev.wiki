@@ -8,7 +8,6 @@ The initial focus of this project is on testing conformance to the [NENA i3 Stan
 
 The NENA i3 Standard refers many other standards.  Some are [other NENA standards that are related to i3](https://www.nena.org/page/standards#NENAi3RelatedDocuments), and some are [IETF (Internet Engineering Task Force)](https://www.ietf.org/) RFCs. In particular, many of the protocols used by NG9-1-1 were defined by the IETF, such as SIP (Session Initiation Protocol), HTTP (Hypertext Transfer Protocol, HELD (HTTP-Enabled Location Delivery), LoST (Location to Service Translation), and more. Conformance to the NENA i3 Standard means conformance to these other protocols, too.
 
-
 ## NENA i3 Normative Terminology
 The NENA i3 standard specifies mandatory requirements, recommendations, and optional behavior.  Each of the three categories has specific key words which, when written in all uppercase characters, are normative.  Any of these words used in lower case do not have special significance beyond normal usage.
 
@@ -36,6 +35,8 @@ The SCS/ICS contains the following enhancements:
     * These have been reviewed, deduped, and categorized for test implementation
   * Recommended and optional requirements can be found on the RO_* tabs. They have not yet been reviewed in detail.
   * Requests for clarification that were sent to the i3 committee are incorporated as they come back.
+* Added "Happy Path" prioritization and notes
+  * These tests focus on validating that the main call flow occurs correctly
 * The SCS and ICS_* tabs are set up for use by the ISO test lab
   * By hiding the columns to the right of the "Conform Y/N" column, and the rows at the bottom that are not applicable (such as "Out of Scope", "Deleted", etc.) it is ready for a lab client to fill in.
 * Tallies some statistics about numbers of requirements for each FE and overall in the Stats tab.
@@ -43,7 +44,8 @@ The SCS/ICS contains the following enhancements:
 This document is actively being updated.  New versions will be posted as major changes are completed. The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
 
 SCS/ICS (Excel format):
-* [SCS_ICS_v251209-1308.xlsx](https://github.com/user-attachments/files/24169525/SCS_ICS_v251209-1308.xlsx)
+* [SCS_ICS_v251218-1239.xlsx](https://github.com/user-attachments/files/24242930/SCS_ICS_v251218-1239.xlsx)
+
 
 ## Original Requirements Spreadsheets from the Interoperability Task Force (ITF)
 The following lists of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  The files for each FE are listed below:
