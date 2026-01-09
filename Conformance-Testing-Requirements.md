@@ -44,7 +44,7 @@ The SCS/ICS contains the following enhancements:
 This document is actively being updated.  New versions will be posted as major changes are completed. The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
 
 SCS/ICS (Excel format):
-* [SCS_ICS_v251218-1239.xlsx](https://github.com/user-attachments/files/24242930/SCS_ICS_v251218-1239.xlsx)
+* [SCS_ICS_v260109-1442.xlsx](https://github.com/user-attachments/files/24535305/SCS_ICS_v260109-1442.xlsx)
 
 
 ## Original Requirements Spreadsheets from the Interoperability Task Force (ITF)
