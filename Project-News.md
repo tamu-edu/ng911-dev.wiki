@@ -1,3 +1,6 @@
+#### 2026-01-29
+* [v4.1](https://github.com/tamu-edu/ng911-dev/releases/tag/v4.1) of the test suite was released. This is a minor release with a new SIP-based stub server to augment the use of the external sipp packatge. It also includes a small set of initial "advanced" tests that began initial implementation of more complex tests with multiple traffic flows, etc.
+
 #### 2025-08-14
 * [v4.0.2](https://github.com/tamu-edu/ng911-dev/releases/tag/v4.0.2) of the test suite was released. This is a patch release that has some minor fixes to some of the tests.
 
