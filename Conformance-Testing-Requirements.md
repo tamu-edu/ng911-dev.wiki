@@ -41,14 +41,15 @@ The SCS/ICS contains the following enhancements:
   * By hiding the columns to the right of the "Conform Y/N" column, and the rows at the bottom that are not applicable (such as "Out of Scope", "Deleted", etc.) it is ready for a lab client to fill in.
 * Tallies some statistics about numbers of requirements for each FE and overall in the Stats tab.
 
-This document is actively being updated.  New versions will be posted as major changes are completed. The initial focus of testing will be on Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
+This document is actively being updated.  New versions will be posted as major changes are completed. The initial focus of testing will be on Mandatory Normative Requirements for these functional elements.  Additional FEs, as well as Recommended and Optional behaviors, will be considered if time and budget permit.
 
 SCS/ICS (Excel format):
-* [SCS_ICS_v260109-1442.xlsx](https://github.com/user-attachments/files/24535305/SCS_ICS_v260109-1442.xlsx)
+* [SCS_ICS_v260416.wiki.xlsx](https://github.com/user-attachments/files/26800945/SCS_ICS_v260416.wiki.xlsx)
+
 
 
 ## Original Requirements Spreadsheets from the Interoperability Task Force (ITF)
-The following lists of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  The files for each FE are listed below:
+The following lists of Requirements, Recommendations, and Options for each of the FEs was developed in conjunction with the [NG9-1-1 Interoperability Task Force](https://ng911interop.org/).  These lists were SUPERSEDED by the combined SCS/ICS linked above, but are kept here for historical reference. The files for each FE are listed below:
 
 * LIS - Location Information Server
   * [LIS_Requirements_v20250813.xlsx](https://github.com/user-attachments/files/21757284/LIS_Requirements_v20250813.xlsx)
