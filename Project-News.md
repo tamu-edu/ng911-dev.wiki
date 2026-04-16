@@ -1,3 +1,6 @@
+#### 2026-04-16
+* [v5.1](https://github.com/tamu-edu/ng911-dev/releases/tag/v5.1) of the test suite was released. This is a minor release mainly intended to overhaul the inline documentation within each FE type's config files as well as the master requirements listing in the SCS/ICS. Also includes test cases covering 10+ new requirements.
+
 #### 2026-04-06
 * [v5.0](https://github.com/tamu-edu/ng911-dev/releases/tag/v5.0) of the test suite was released. This is a major release which includes many new internal features, greatly increased code quality and 40+ additional requirements testing. Additional requirements are still wrapping up testing and will be enabled/released in a future minor release.
 
