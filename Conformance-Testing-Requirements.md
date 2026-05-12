@@ -45,7 +45,7 @@ This document is actively being updated.  New versions will be posted as major c
 
 SCS/ICS (Excel format):
 * [SCS_ICS_v260512.wiki.xlsx](https://github.com/user-attachments/files/27656028/SCS_ICS_v260512.wiki.xlsx)
-[SCS_ICS_v260512.wiki.xlsx](https://github.com/user-attachments/files/27656028/SCS_ICS_v260512.wiki.xlsx)
+
 
 
 
