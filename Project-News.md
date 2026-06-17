@@ -1,5 +1,9 @@
+#### 2026-06-15
+* [v5.3](https://github.com/tamu-edu/ng911-dev/releases/tag/v5.3) of the test suite was released. This is a minor release adding test descriptions and routines for 6 additional requirements. This also adds the initial architecture and test case for interoperability and end-to-end mode. The test case is a proof-of-concept for BCF+ESRP integrated testing but will be expanded in both available elements for inclusion as well as coverage for simulated elements.
+
 #### 2026-05-12
-* [v5.2](https://github.com/tamu-edu/ng911-dev/releases/tag/v5.2) of the test suite was released. This is a minor release adding test descriptions and routines for 10 additional requirements.
+* [v5.2](https://github.com/tamu-edu/ng911-dev/releases/tag/v5.2) of the test suite was released. This is a minor release adding test descriptions and 
+routines for 10 additional requirements.
 
 #### 2026-04-16
 * [v5.1](https://github.com/tamu-edu/ng911-dev/releases/tag/v5.1) of the test suite was released. This is a minor release mainly intended to overhaul the inline documentation within each FE type's config files as well as the master requirements listing in the SCS/ICS. Also includes test cases covering 10+ new requirements.
