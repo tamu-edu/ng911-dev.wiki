@@ -6,7 +6,7 @@ The NG9-1-1 Conformance and Interoperability Testing Project from the [U.S. Depa
 * Developing all the documentation necessary to become accredited, and share it publicly
 * Going through the audit process to obtain accreditation
 
-The [Texas A&M Center for Applied Communications and Networks (CACN)](http://cacn.tamus.edu) will be undergoing the requisite accreditation audit in the near future. CACN is making all of the documentation and training publicly available, so that other labs can use them to become accredited.
+The [Texas A&M Center for Applied Communications and Networks (CACN)](http://cacn.tamus.edu) has completed the requisite accreditation audit and is now ISO 17025 accredited for NG9-1-1 testing. CACN is making all of the documentation and training publicly available, so that other labs can use them to become accredited.
 
 # Accreditation Process
 The sequence of steps to become and remain an ISO accredited lab are:
