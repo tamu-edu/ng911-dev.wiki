@@ -24,6 +24,6 @@ The sequence of steps to become and remain an ISO accredited lab are:
 1. Operate the Lab
    * The lab begins operating according to the defined policies and procedures
 1. Undergo an Audit
-   * An approved ISO auditor visits the lab in person and confirms that the lab is operating according to the defined policies and procedures.
+   * An approved ISO auditor visits the lab in person or remotely, depending on the SOPs, and confirms that the lab is operating according to the defined policies and procedures.
 1. Repeat
    * Accredited labs must undergo regular audits every few years to maintain their accreditation.
